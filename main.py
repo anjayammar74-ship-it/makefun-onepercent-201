@@ -2,15 +2,15 @@
 
 Writes the dying phone's final sentence to /output/entry.txt.
 The line is a punchline, kept short: a specific late-night scene
-(11:48 p.m., 1 percent, a 4K recording) and one twist at the end --
-this is a rescue, not a documentary.
+(a 6:30 alarm it will miss, 1 percent at 2:47 a.m., a face lit
+for one video too many) and the punch at the end -- video forty.
 """
 
 import os
 
 LINE = (
-    "It's 11:48 p.m. and I'm at 1% \u2014 stop filming me in 4K and "
-    "find a charger; this is a rescue, not a documentary."
+    "Tell my 6:30 alarm I won't make it: at 1%, I die at 2:47 a.m. "
+    "lighting your face for video forty."
 )
 
 
